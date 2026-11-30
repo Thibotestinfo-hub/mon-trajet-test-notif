@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-11-27T07:58:47+01:00",
+ "genere": "2026-11-30T07:58:45+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -34,9 +34,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 0,
-    "vent": 6,
+    "prob": 13,
+    "temp": 2,
+    "vent": 10,
     "picto": "soleil"
    }
   },
@@ -55,9 +55,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 1,
-    "vent": 7,
+    "prob": 15,
+    "temp": 2,
+    "vent": 11,
     "picto": "soleil"
    }
   },
@@ -76,9 +76,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 1,
-    "vent": 6,
+    "prob": 13,
+    "temp": 2,
+    "vent": 8,
     "picto": "soleil"
    }
   }
@@ -88,20 +88,20 @@
  ],
  "prochains": [
   {
-   "h": "07:58",
-   "dest": "Poissy"
+   "h": "07:33",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "07:43",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "07:53",
+   "dest": "Saint-Germain-en-Laye"
   },
   {
    "h": "08:00",
    "dest": "Rueil-Malmaison"
-  },
-  {
-   "h": "08:03",
-   "dest": "Saint-Germain-en-Laye"
-  },
-  {
-   "h": "08:04",
-   "dest": "Cergy le Haut"
   }
  ],
  "notifier": true
