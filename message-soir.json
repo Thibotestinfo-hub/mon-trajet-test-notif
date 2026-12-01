@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-11-30T18:00:04+01:00",
+ "genere": "2026-12-01T18:00:17+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -27,10 +27,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 18,
-    "temp": 5,
-    "vent": 10,
-    "picto": "soleil"
+    "prob": 30,
+    "temp": 7,
+    "vent": 11,
+    "picto": "nuage"
    }
   },
   {
@@ -48,10 +48,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 13,
-    "temp": 6,
-    "vent": 10,
-    "picto": "soleil"
+    "prob": 30,
+    "temp": 7,
+    "vent": 11,
+    "picto": "nuage"
    }
   },
   {
@@ -69,10 +69,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 8,
-    "temp": 6,
-    "vent": 10,
-    "picto": "soleil"
+    "prob": 28,
+    "temp": 7,
+    "vent": 11,
+    "picto": "nuage"
    }
   }
  ],
@@ -81,20 +81,20 @@
  ],
  "prochains": [
   {
-   "h": "17:57",
-   "dest": "Saint-Martin d'Étampes"
-  },
-  {
-   "h": "18:02",
-   "dest": "Juvisy"
-  },
-  {
    "h": "18:03",
    "dest": "Versailles Château Rive Gauche"
   },
   {
+   "h": "18:03",
+   "dest": "Juvisy"
+  },
+  {
    "h": "18:08",
    "dest": "Dourdan"
+  },
+  {
+   "h": "18:12",
+   "dest": "Saint-Martin d'Étampes"
   }
  ],
  "notifier": true
