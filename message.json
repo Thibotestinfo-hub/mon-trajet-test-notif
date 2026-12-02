@@ -1,44 +1,51 @@
 {
- "moment": "soir",
- "libelle": "Bureau → Domicile",
- "genere": "2026-12-01T18:00:17+01:00",
+ "moment": "matin",
+ "libelle": "Domicile → Bureau",
+ "genere": "2026-12-02T07:58:19+01:00",
  "plage": [
-  "18h15",
-  "19h45"
+  "08h15",
+  "08h40"
  ],
  "statut": "perturbe",
  "titre": "RER C perturbé",
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes",
+ "message": "RER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
- "departs": null,
- "pluie_mm": 0.0,
+ "departs": {
+  "confort": null,
+  "tard": "08h28",
+  "cible_confort": "09h15",
+  "cible_tard": "09h30",
+  "confort_perdu": true,
+  "intenable": false
+ },
+ "pluie_mm": 0.1,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
-   "nom": "Marche jusqu'à Issy-Val-de-Seine",
+   "nom": "Marche jusqu'à Vincennes RER",
    "ligne": null,
    "etat": "ok",
-   "duree": 6,
+   "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 30,
+    "mm": 0.09,
+    "prob": 33,
     "temp": 7,
-    "vent": 11,
+    "vent": 10,
     "picto": "nuage"
    }
   },
   {
-   "nom": "Issy-Val-de-Seine → Austerlitz",
-   "ligne": "RER C",
-   "etat": "ko",
-   "duree": 19,
-   "couleur": "#FFCE00"
+   "nom": "Vincennes → Gare de Lyon",
+   "ligne": "RER A",
+   "etat": "ok",
+   "duree": 10,
+   "couleur": "#E2231A"
   },
   {
    "nom": "Passerelle Charles-de-Gaulle",
@@ -47,31 +54,31 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 30,
-    "temp": 7,
-    "vent": 11,
+    "mm": 0.15,
+    "prob": 28,
+    "temp": 8,
+    "vent": 10,
     "picto": "nuage"
    }
   },
   {
-   "nom": "Gare de Lyon → Vincennes",
-   "ligne": "RER A",
-   "etat": "ok",
-   "duree": 11,
-   "couleur": "#E2231A"
+   "nom": "Austerlitz → Issy-Val-de-Seine",
+   "ligne": "RER C",
+   "etat": "ko",
+   "duree": 19,
+   "couleur": "#FFCE00"
   },
   {
-   "nom": "Marche jusqu'au domicile",
+   "nom": "Marche jusqu'au bureau",
    "ligne": null,
    "etat": "ok",
-   "duree": 5,
+   "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 28,
-    "temp": 7,
-    "vent": 11,
+    "mm": 0.03,
+    "prob": 25,
+    "temp": 8,
+    "vent": 8,
     "picto": "nuage"
    }
   }
@@ -81,20 +88,20 @@
  ],
  "prochains": [
   {
-   "h": "18:03",
-   "dest": "Versailles Château Rive Gauche"
+   "h": "07:59",
+   "dest": "Poissy"
   },
   {
-   "h": "18:03",
-   "dest": "Juvisy"
+   "h": "08:00",
+   "dest": "Rueil-Malmaison"
   },
   {
-   "h": "18:08",
-   "dest": "Dourdan"
+   "h": "08:02",
+   "dest": "Saint-Germain-en-Laye"
   },
   {
-   "h": "18:12",
-   "dest": "Saint-Martin d'Étampes"
+   "h": "08:02",
+   "dest": "Saint-Germain-en-Laye"
   }
  ],
  "notifier": true

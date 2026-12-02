@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-01T18:00:17+01:00",
- "jour": "2026-12-01",
+ "genere": "2026-12-02T07:58:19+01:00",
+ "jour": "2026-12-02",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1341,6 +1341,10 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
+     "h": "07:14",
+     "dest": "Juvisy"
+    },
+    {
      "h": "07:22",
      "dest": "Dourdan la Forêt"
     },
@@ -1359,10 +1363,6 @@
     {
      "h": "07:52",
      "dest": "Dourdan la Forêt"
-    },
-    {
-     "h": "07:59",
-     "dest": "Juvisy"
     },
     {
      "h": "08:07",
@@ -1607,6 +1607,10 @@
     {
      "h": "16:31",
      "dest": "Juvisy"
+    },
+    {
+     "h": "16:37",
+     "dest": "Dourdan"
     },
     {
      "h": "16:42",

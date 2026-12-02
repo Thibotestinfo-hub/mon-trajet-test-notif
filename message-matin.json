@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-01T07:58:39+01:00",
+ "genere": "2026-12-02T07:58:19+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -23,7 +23,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.0,
+ "pluie_mm": 0.1,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -33,10 +33,10 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 30,
-    "temp": 4,
-    "vent": 12,
+    "mm": 0.09,
+    "prob": 33,
+    "temp": 7,
+    "vent": 10,
     "picto": "nuage"
    }
   },
@@ -54,10 +54,10 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 33,
-    "temp": 5,
-    "vent": 13,
+    "mm": 0.15,
+    "prob": 28,
+    "temp": 8,
+    "vent": 10,
     "picto": "nuage"
    }
   },
@@ -75,10 +75,10 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 30,
-    "temp": 5,
-    "vent": 9,
+    "mm": 0.03,
+    "prob": 25,
+    "temp": 8,
+    "vent": 8,
     "picto": "nuage"
    }
   }
@@ -88,7 +88,7 @@
  ],
  "prochains": [
   {
-   "h": "07:58",
+   "h": "07:59",
    "dest": "Poissy"
   },
   {
@@ -96,12 +96,12 @@
    "dest": "Rueil-Malmaison"
   },
   {
-   "h": "08:03",
+   "h": "08:02",
    "dest": "Saint-Germain-en-Laye"
   },
   {
-   "h": "08:03",
-   "dest": "Cergy le Haut"
+   "h": "08:02",
+   "dest": "Saint-Germain-en-Laye"
   }
  ],
  "notifier": true
