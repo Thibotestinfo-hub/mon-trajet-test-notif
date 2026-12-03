@@ -1,23 +1,22 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-02T18:00:46+01:00",
+ "genere": "2026-12-03T18:01:18+01:00",
  "plage": [
   "18h15",
   "19h45"
  ],
  "statut": "perturbe",
- "titre": "RER C et RER A perturbé",
+ "titre": "RER C perturbé",
  "lignes": [
-  "RER C",
-  "RER A"
+  "RER C"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nÀ Issy-Val-de-Seine, un trou de 29 mn est annoncé entre deux passages.\nPluie annoncée sur la passerelle : 0,5 mm.",
+ "message": "RER C perturbé, et les alternatives le sont aussi.",
  "arbitrage": null,
- "a_confirmer": true,
- "retard_mn": 8,
+ "a_confirmer": false,
+ "retard_mn": 0,
  "departs": null,
- "pluie_mm": 0.5,
+ "pluie_mm": null,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -25,14 +24,7 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.66,
-    "prob": 65,
-    "temp": 9,
-    "vent": 8,
-    "picto": "pluie"
-   }
+   "couleur": "#8a8f98"
   },
   {
    "nom": "Issy-Val-de-Seine → Austerlitz",
@@ -44,21 +36,14 @@
   {
    "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
-   "etat": "pluie",
+   "etat": "ok",
    "duree": 10,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.45,
-    "prob": 63,
-    "temp": 9,
-    "vent": 10,
-    "picto": "pluie"
-   }
+   "couleur": "#8a8f98"
   },
   {
    "nom": "Gare de Lyon → Vincennes",
    "ligne": "RER A",
-   "etat": "ko",
+   "etat": "ok",
    "duree": 11,
    "couleur": "#E2231A"
   },
@@ -67,36 +52,28 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.5,
-    "prob": 63,
-    "temp": 9,
-    "vent": 8,
-    "picto": "pluie"
-   }
+   "couleur": "#8a8f98"
   }
  ],
  "detail": [
-  "Période : toute la journée Dates : du lundi 14 septembre au samedi 19 décembre 2026. La gare de Saint-Michel du métro 4 n'est pas desservie. Motif : travaux de modernisation de la gare",
-  "Le trafic est interrompu entre Vincennes et Val de Fontenay et entre Vincennes et Fontenay-sous-Bois dans les 2 sens jusqu'à 19h15 et très perturbé sur le reste de la ligne. Pour plus d'informations sur cette perturbatio"
+  "Période : toute la journée Dates : du lundi 14 septembre au samedi 19 décembre 2026. La gare de Saint-Michel du métro 4 n'est pas desservie. Motif : travaux de modernisation de la gare"
  ],
  "prochains": [
   {
-   "h": "17:31",
+   "h": "18:01",
    "dest": "Juvisy"
   },
   {
-   "h": "17:31",
-   "dest": "Juvisy"
+   "h": "18:04",
+   "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:00",
+   "h": "18:07",
+   "dest": "Dourdan"
+  },
+  {
+   "h": "18:12",
    "dest": "Saint-Martin d'Étampes"
-  },
-  {
-   "h": "18:03",
-   "dest": "Juvisy"
   }
  ],
  "notifier": true
