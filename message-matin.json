@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-02T07:58:19+01:00",
+ "genere": "2026-12-03T07:59:21+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -23,7 +23,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.1,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -33,11 +33,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.09,
-    "prob": 33,
+    "mm": 0.0,
+    "prob": 0,
     "temp": 7,
-    "vent": 10,
-    "picto": "nuage"
+    "vent": 5,
+    "picto": "soleil"
    }
   },
   {
@@ -54,11 +54,11 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.15,
-    "prob": 28,
-    "temp": 8,
-    "vent": 10,
-    "picto": "nuage"
+    "mm": 0.0,
+    "prob": 3,
+    "temp": 7,
+    "vent": 6,
+    "picto": "soleil"
    }
   },
   {
@@ -75,34 +75,17 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.03,
-    "prob": 25,
-    "temp": 8,
-    "vent": 8,
-    "picto": "nuage"
+    "mm": 0.0,
+    "prob": 3,
+    "temp": 7,
+    "vent": 6,
+    "picto": "soleil"
    }
   }
  ],
  "detail": [
   "Période : toute la journée Dates : du lundi 14 septembre au samedi 19 décembre 2026. La gare de Saint-Michel du métro 4 n'est pas desservie. Motif : travaux de modernisation de la gare"
  ],
- "prochains": [
-  {
-   "h": "07:59",
-   "dest": "Poissy"
-  },
-  {
-   "h": "08:00",
-   "dest": "Rueil-Malmaison"
-  },
-  {
-   "h": "08:02",
-   "dest": "Saint-Germain-en-Laye"
-  },
-  {
-   "h": "08:02",
-   "dest": "Saint-Germain-en-Laye"
-  }
- ],
+ "prochains": [],
  "notifier": true
 }
