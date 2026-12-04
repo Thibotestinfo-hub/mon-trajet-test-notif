@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-03T18:01:18+01:00",
+ "genere": "2026-12-04T18:01:07+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -64,7 +64,7 @@
    "dest": "Juvisy"
   },
   {
-   "h": "18:04",
+   "h": "18:03",
    "dest": "Versailles Château Rive Gauche"
   },
   {
