@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-03T18:01:18+01:00",
- "jour": "2026-12-03",
+ "genere": "2026-12-04T07:58:13+01:00",
+ "jour": "2026-12-04",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1367,10 +1367,6 @@
     {
      "h": "08:13",
      "dest": "Juvisy"
-    },
-    {
-     "h": "08:16",
-     "dest": "Bibliothèque François Mitterrand"
     },
     {
      "h": "08:22",
