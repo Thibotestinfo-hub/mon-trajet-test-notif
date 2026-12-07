@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-04T07:58:13+01:00",
+ "genere": "2026-12-07T07:59:05+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -34,8 +34,8 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 8,
-    "temp": 6,
+    "prob": 0,
+    "temp": 0,
     "vent": 5,
     "picto": "soleil"
    }
@@ -55,9 +55,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 5,
-    "temp": 6,
-    "vent": 3,
+    "prob": 0,
+    "temp": 0,
+    "vent": 4,
     "picto": "soleil"
    }
   },
@@ -76,15 +76,15 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 5,
-    "temp": 7,
-    "vent": 2,
+    "prob": 0,
+    "temp": 1,
+    "vent": 4,
     "picto": "soleil"
    }
   }
  ],
  "detail": [
-  "Période : toute la journée Dates : du lundi 14 septembre au samedi 19 décembre 2026. La gare de Saint-Michel du métro 4 n'est pas desservie. Motif : travaux de modernisation de la gare"
+  "La gare de Champ de Mars n'est pas desservie jusqu'à nouvel avis. Rendez-vous sur la rubrique \"Recherche Itinéraire\", pour retrouver un itinéraire prenant en compte cette perturbation. Pour plus d'informations sur cette "
  ],
  "prochains": [
   {
@@ -92,16 +92,16 @@
    "dest": "Poissy"
   },
   {
-   "h": "08:04",
+   "h": "08:00",
    "dest": "Rueil-Malmaison"
   },
   {
-   "h": "08:05",
-   "dest": "Cergy le Haut"
+   "h": "08:03",
+   "dest": "Saint-Germain-en-Laye"
   },
   {
-   "h": "08:06",
-   "dest": "Saint-Germain-en-Laye"
+   "h": "08:04",
+   "dest": "Cergy le Haut"
   }
  ],
  "notifier": true

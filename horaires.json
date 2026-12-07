@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-04T18:01:07+01:00",
- "jour": "2026-12-04",
+ "genere": "2026-12-07T07:59:05+01:00",
+ "jour": "2026-12-07",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1026,7 +1026,7 @@
     },
     {
      "h": "19:13",
-     "dest": "Rueil-Malmaison"
+     "dest": "La Défense"
     },
     {
      "h": "19:15",
@@ -1150,7 +1150,7 @@
     },
     {
      "h": "21:12",
-     "dest": "Cergy le Haut"
+     "dest": "Poissy"
     },
     {
      "h": "21:17",
@@ -1158,7 +1158,7 @@
     },
     {
      "h": "21:22",
-     "dest": "Poissy"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "21:30",
@@ -1166,7 +1166,7 @@
     },
     {
      "h": "21:37",
-     "dest": "Sartrouville"
+     "dest": "Poissy"
     },
     {
      "h": "21:45",
@@ -1174,7 +1174,7 @@
     },
     {
      "h": "21:52",
-     "dest": "Poissy"
+     "dest": "Sartrouville"
     },
     {
      "h": "21:58",
@@ -1241,8 +1241,16 @@
      "dest": "La Défense"
     },
     {
+     "h": "23:53",
+     "dest": "La Défense"
+    },
+    {
      "h": "23:57",
      "dest": "Saint-Germain-en-Laye"
+    },
+    {
+     "h": "00:00",
+     "dest": "La Défense"
     },
     {
      "h": "00:04",
@@ -1367,6 +1375,10 @@
     {
      "h": "08:13",
      "dest": "Juvisy"
+    },
+    {
+     "h": "08:16",
+     "dest": "Bibliothèque François Mitterrand"
     },
     {
      "h": "08:22",
