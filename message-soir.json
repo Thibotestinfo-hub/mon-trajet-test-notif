@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-04T18:01:07+01:00",
+ "genere": "2026-12-07T18:01:12+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -11,10 +11,10 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.",
+ "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes",
  "arbitrage": null,
  "a_confirmer": false,
- "retard_mn": 0,
+ "retard_mn": 10,
  "departs": null,
  "pluie_mm": null,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
@@ -60,6 +60,10 @@
  ],
  "prochains": [
   {
+   "h": "17:42",
+   "dest": "Saint-Martin d'Étampes"
+  },
+  {
    "h": "18:01",
    "dest": "Juvisy"
   },
@@ -68,12 +72,8 @@
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:07",
+   "h": "18:09",
    "dest": "Dourdan"
-  },
-  {
-   "h": "18:12",
-   "dest": "Saint-Martin d'Étampes"
   }
  ],
  "notifier": true
