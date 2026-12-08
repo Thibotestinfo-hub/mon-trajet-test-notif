@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-07T18:01:12+01:00",
+ "genere": "2026-12-08T17:59:21+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -11,12 +11,12 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes",
+ "message": "RER C perturbé, et les alternatives le sont aussi.",
  "arbitrage": null,
  "a_confirmer": false,
- "retard_mn": 10,
+ "retard_mn": 0,
  "departs": null,
- "pluie_mm": null,
+ "pluie_mm": 0.1,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -24,7 +24,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.29,
+    "prob": 3,
+    "temp": 4,
+    "vent": 6,
+    "picto": "pluie"
+   }
   },
   {
    "nom": "Issy-Val-de-Seine → Austerlitz",
@@ -38,7 +45,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 10,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.06,
+    "prob": 8,
+    "temp": 4,
+    "vent": 7,
+    "picto": "soleil"
+   }
   },
   {
    "nom": "Gare de Lyon → Vincennes",
@@ -52,7 +66,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 15,
+    "temp": 3,
+    "vent": 7,
+    "picto": "soleil"
+   }
   }
  ],
  "detail": [
@@ -60,20 +81,20 @@
  ],
  "prochains": [
   {
-   "h": "17:42",
-   "dest": "Saint-Martin d'Étampes"
-  },
-  {
-   "h": "18:01",
+   "h": "18:02",
    "dest": "Juvisy"
   },
   {
-   "h": "18:03",
+   "h": "18:05",
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:09",
+   "h": "18:07",
    "dest": "Dourdan"
+  },
+  {
+   "h": "18:10",
+   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   }
  ],
  "notifier": true
