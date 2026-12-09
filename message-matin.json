@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-08T07:58:18+01:00",
+ "genere": "2026-12-09T07:58:12+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -34,9 +34,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 3,
-    "temp": 1,
-    "vent": 5,
+    "prob": 0,
+    "temp": 9,
+    "vent": 13,
     "picto": "soleil"
    }
   },
@@ -55,9 +55,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 1,
-    "vent": 5,
+    "prob": 13,
+    "temp": 9,
+    "vent": 13,
     "picto": "soleil"
    }
   },
@@ -76,9 +76,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 1,
-    "vent": 5,
+    "prob": 5,
+    "temp": 9,
+    "vent": 15,
     "picto": "soleil"
    }
   }
@@ -92,16 +92,16 @@
    "dest": "Poissy"
   },
   {
-   "h": "08:01",
+   "h": "08:00",
    "dest": "Rueil-Malmaison"
   },
   {
-   "h": "08:04",
-   "dest": "Cergy le Haut"
+   "h": "08:03",
+   "dest": "Saint-Germain-en-Laye"
   },
   {
-   "h": "08:04",
-   "dest": "Saint-Germain-en-Laye"
+   "h": "08:06",
+   "dest": "Cergy le Haut"
   }
  ],
  "notifier": true
