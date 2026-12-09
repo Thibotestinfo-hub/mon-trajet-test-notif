@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-08T17:59:21+01:00",
+ "genere": "2026-12-09T17:59:19+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -11,10 +11,10 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.",
+ "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes\nÀ Issy-Val-de-Seine, un trou de 32 mn est annoncé entre deux passages.",
  "arbitrage": null,
  "a_confirmer": false,
- "retard_mn": 0,
+ "retard_mn": 10,
  "departs": null,
  "pluie_mm": 0.1,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
@@ -26,11 +26,11 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.29,
-    "prob": 3,
-    "temp": 4,
-    "vent": 6,
-    "picto": "pluie"
+    "mm": 0.12,
+    "prob": 45,
+    "temp": 11,
+    "vent": 17,
+    "picto": "nuage"
    }
   },
   {
@@ -48,10 +48,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.06,
-    "prob": 8,
-    "temp": 4,
-    "vent": 7,
-    "picto": "soleil"
+    "prob": 53,
+    "temp": 11,
+    "vent": 16,
+    "picto": "risque"
    }
   },
   {
@@ -68,11 +68,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 15,
-    "temp": 3,
-    "vent": 7,
-    "picto": "soleil"
+    "mm": 0.12,
+    "prob": 60,
+    "temp": 11,
+    "vent": 15,
+    "picto": "risque"
    }
   }
  ],
@@ -81,19 +81,19 @@
  ],
  "prochains": [
   {
-   "h": "18:02",
+   "h": "17:29",
+   "dest": "Chaville - Vélizy"
+  },
+  {
+   "h": "18:01",
    "dest": "Juvisy"
   },
   {
-   "h": "18:05",
+   "h": "18:03",
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:07",
-   "dest": "Dourdan"
-  },
-  {
-   "h": "18:10",
+   "h": "18:09",
    "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   }
  ],

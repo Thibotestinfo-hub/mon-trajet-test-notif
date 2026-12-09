@@ -1,51 +1,44 @@
 {
- "moment": "matin",
- "libelle": "Domicile → Bureau",
- "genere": "2026-12-09T07:58:12+01:00",
+ "moment": "soir",
+ "libelle": "Bureau → Domicile",
+ "genere": "2026-12-09T17:59:19+01:00",
  "plage": [
-  "08h15",
-  "08h40"
+  "18h15",
+  "19h45"
  ],
  "statut": "perturbe",
  "titre": "RER C perturbé",
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
+ "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes\nÀ Issy-Val-de-Seine, un trou de 32 mn est annoncé entre deux passages.",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
- "departs": {
-  "confort": null,
-  "tard": "08h28",
-  "cible_confort": "09h15",
-  "cible_tard": "09h30",
-  "confort_perdu": true,
-  "intenable": false
- },
- "pluie_mm": 0.0,
+ "departs": null,
+ "pluie_mm": 0.1,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
-   "nom": "Marche jusqu'à Vincennes RER",
+   "nom": "Marche jusqu'à Issy-Val-de-Seine",
    "ligne": null,
    "etat": "ok",
-   "duree": 5,
+   "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 0,
-    "temp": 9,
-    "vent": 13,
-    "picto": "soleil"
+    "mm": 0.12,
+    "prob": 45,
+    "temp": 11,
+    "vent": 17,
+    "picto": "nuage"
    }
   },
   {
-   "nom": "Vincennes → Gare de Lyon",
-   "ligne": "RER A",
-   "etat": "ok",
-   "duree": 10,
-   "couleur": "#E2231A"
+   "nom": "Issy-Val-de-Seine → Austerlitz",
+   "ligne": "RER C",
+   "etat": "ko",
+   "duree": 19,
+   "couleur": "#FFCE00"
   },
   {
    "nom": "Passerelle Charles-de-Gaulle",
@@ -54,32 +47,32 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 13,
-    "temp": 9,
-    "vent": 13,
-    "picto": "soleil"
+    "mm": 0.06,
+    "prob": 53,
+    "temp": 11,
+    "vent": 16,
+    "picto": "risque"
    }
   },
   {
-   "nom": "Austerlitz → Issy-Val-de-Seine",
-   "ligne": "RER C",
-   "etat": "ko",
-   "duree": 19,
-   "couleur": "#FFCE00"
+   "nom": "Gare de Lyon → Vincennes",
+   "ligne": "RER A",
+   "etat": "ok",
+   "duree": 11,
+   "couleur": "#E2231A"
   },
   {
-   "nom": "Marche jusqu'au bureau",
+   "nom": "Marche jusqu'au domicile",
    "ligne": null,
    "etat": "ok",
-   "duree": 6,
+   "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 5,
-    "temp": 9,
+    "mm": 0.12,
+    "prob": 60,
+    "temp": 11,
     "vent": 15,
-    "picto": "soleil"
+    "picto": "risque"
    }
   }
  ],
@@ -88,20 +81,20 @@
  ],
  "prochains": [
   {
-   "h": "07:58",
-   "dest": "Poissy"
+   "h": "17:29",
+   "dest": "Chaville - Vélizy"
   },
   {
-   "h": "08:00",
-   "dest": "Rueil-Malmaison"
+   "h": "18:01",
+   "dest": "Juvisy"
   },
   {
-   "h": "08:03",
-   "dest": "Saint-Germain-en-Laye"
+   "h": "18:03",
+   "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "08:06",
-   "dest": "Cergy le Haut"
+   "h": "18:09",
+   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   }
  ],
  "notifier": true
