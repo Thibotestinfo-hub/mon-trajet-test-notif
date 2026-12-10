@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-09T17:59:19+01:00",
- "jour": "2026-12-09",
+ "genere": "2026-12-10T07:58:17+01:00",
+ "jour": "2026-12-10",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1026,7 +1026,7 @@
     },
     {
      "h": "19:13",
-     "dest": "La Défense"
+     "dest": "Rueil-Malmaison"
     },
     {
      "h": "19:15",
@@ -1241,16 +1241,8 @@
      "dest": "La Défense"
     },
     {
-     "h": "23:53",
-     "dest": "La Défense"
-    },
-    {
      "h": "23:57",
      "dest": "Saint-Germain-en-Laye"
-    },
-    {
-     "h": "00:00",
-     "dest": "La Défense"
     },
     {
      "h": "00:04",
