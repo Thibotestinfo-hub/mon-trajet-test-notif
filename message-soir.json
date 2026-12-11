@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-10T17:59:29+01:00",
+ "genere": "2026-12-11T18:00:51+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -12,12 +12,12 @@
   "RER C",
   "RER A"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nPluie annoncée sur la passerelle : 0,5 mm.",
+ "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied",
  "arbitrage": null,
  "a_confirmer": true,
  "retard_mn": 8,
  "departs": null,
- "pluie_mm": 0.5,
+ "pluie_mm": null,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -25,14 +25,7 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.81,
-    "prob": 63,
-    "temp": 12,
-    "vent": 25,
-    "picto": "pluie"
-   }
+   "couleur": "#8a8f98"
   },
   {
    "nom": "Issy-Val-de-Seine → Austerlitz",
@@ -44,16 +37,9 @@
   {
    "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
-   "etat": "pluie",
+   "etat": "ok",
    "duree": 10,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.52,
-    "prob": 65,
-    "temp": 12,
-    "vent": 27,
-    "picto": "pluie"
-   }
+   "couleur": "#8a8f98"
   },
   {
    "nom": "Gare de Lyon → Vincennes",
@@ -67,35 +53,28 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.12,
-    "prob": 53,
-    "temp": 12,
-    "vent": 21,
-    "picto": "risque"
-   }
+   "couleur": "#8a8f98"
   }
  ],
  "detail": [
   "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare",
-  "Le trafic est perturbé de Vincennes vers Cergy le Haut, Poissy et Saint-Germain-en-Laye. Pour plus d'informations sur cette perturbation, consultez le fil X du RER A . Motif : incident technique en gare de Charles de Gau"
+  "Le trafic du RER A sera perturbé à partir du 14 décembre 2026. Pour préparer vos trajets, retrouvez chaque jour à 17h les horaires des trains qui devraient circuler le lendemain sur l’application Ile-de-France Mobilités "
  ],
  "prochains": [
   {
-   "h": "18:02",
+   "h": "18:01",
    "dest": "Juvisy"
   },
   {
-   "h": "18:03",
+   "h": "18:02",
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:10",
+   "h": "18:09",
    "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   },
   {
-   "h": "18:12",
+   "h": "18:09",
    "dest": "Dourdan"
   }
  ],

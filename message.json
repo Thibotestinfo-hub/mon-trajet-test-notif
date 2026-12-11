@@ -1,107 +1,81 @@
 {
- "moment": "matin",
- "libelle": "Domicile → Bureau",
- "genere": "2026-12-11T07:58:41+01:00",
+ "moment": "soir",
+ "libelle": "Bureau → Domicile",
+ "genere": "2026-12-11T18:00:51+01:00",
  "plage": [
-  "08h15",
-  "08h40"
+  "18h15",
+  "19h45"
  ],
  "statut": "perturbe",
- "titre": "RER C perturbé",
+ "titre": "RER C et RER A perturbé",
  "lignes": [
-  "RER C"
+  "RER C",
+  "RER A"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\nÀ Vincennes RER, un trou de 26 mn est annoncé entre deux passages.",
+ "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied",
  "arbitrage": null,
- "a_confirmer": false,
- "retard_mn": 10,
- "departs": {
-  "confort": null,
-  "tard": "08h28",
-  "cible_confort": "09h15",
-  "cible_tard": "09h30",
-  "confort_perdu": true,
-  "intenable": false
- },
- "pluie_mm": 0.1,
+ "a_confirmer": true,
+ "retard_mn": 8,
+ "departs": null,
+ "pluie_mm": null,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
-   "nom": "Marche jusqu'à Vincennes RER",
+   "nom": "Marche jusqu'à Issy-Val-de-Seine",
    "ligne": null,
    "etat": "ok",
-   "duree": 5,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.09,
-    "prob": 73,
-    "temp": 10,
-    "vent": 12,
-    "picto": "risque"
-   }
+   "duree": 6,
+   "couleur": "#8a8f98"
   },
   {
-   "nom": "Vincennes → Gare de Lyon",
-   "ligne": "RER A",
-   "etat": "ok",
-   "duree": 10,
-   "couleur": "#E2231A"
-  },
-  {
-   "nom": "Passerelle Charles-de-Gaulle",
-   "ligne": null,
-   "etat": "ok",
-   "duree": 10,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.15,
-    "prob": 78,
-    "temp": 10,
-    "vent": 11,
-    "picto": "risque"
-   }
-  },
-  {
-   "nom": "Austerlitz → Issy-Val-de-Seine",
+   "nom": "Issy-Val-de-Seine → Austerlitz",
    "ligne": "RER C",
    "etat": "ko",
    "duree": 19,
    "couleur": "#FFCE00"
   },
   {
-   "nom": "Marche jusqu'au bureau",
+   "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
    "etat": "ok",
-   "duree": 6,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.1,
-    "prob": 83,
-    "temp": 10,
-    "vent": 10,
-    "picto": "risque"
-   }
+   "duree": 10,
+   "couleur": "#8a8f98"
+  },
+  {
+   "nom": "Gare de Lyon → Vincennes",
+   "ligne": "RER A",
+   "etat": "ko",
+   "duree": 11,
+   "couleur": "#E2231A"
+  },
+  {
+   "nom": "Marche jusqu'au domicile",
+   "ligne": null,
+   "etat": "ok",
+   "duree": 5,
+   "couleur": "#8a8f98"
   }
  ],
  "detail": [
-  "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare"
+  "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare",
+  "Le trafic du RER A sera perturbé à partir du 14 décembre 2026. Pour préparer vos trajets, retrouvez chaque jour à 17h les horaires des trains qui devraient circuler le lendemain sur l’application Ile-de-France Mobilités "
  ],
  "prochains": [
   {
-   "h": "07:28",
-   "dest": "Cergy le Haut"
+   "h": "18:01",
+   "dest": "Juvisy"
   },
   {
-   "h": "07:33",
-   "dest": "Poissy"
+   "h": "18:02",
+   "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "07:59",
-   "dest": "Rueil-Malmaison"
+   "h": "18:09",
+   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   },
   {
-   "h": "08:03",
-   "dest": "Saint-Germain-en-Laye"
+   "h": "18:09",
+   "dest": "Dourdan"
   }
  ],
  "notifier": true
