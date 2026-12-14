@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-11T18:00:51+01:00",
+ "genere": "2026-12-14T17:59:45+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -17,7 +17,7 @@
  "a_confirmer": true,
  "retard_mn": 8,
  "departs": null,
- "pluie_mm": null,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -25,7 +25,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 14,
+    "picto": "soleil"
+   }
   },
   {
    "nom": "Issy-Val-de-Seine → Austerlitz",
@@ -39,7 +46,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 10,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 13,
+    "picto": "soleil"
+   }
   },
   {
    "nom": "Gare de Lyon → Vincennes",
@@ -53,12 +67,19 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 12,
+    "picto": "soleil"
+   }
   }
  ],
  "detail": [
   "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare",
-  "Le trafic du RER A sera perturbé à partir du 14 décembre 2026. Pour préparer vos trajets, retrouvez chaque jour à 17h les horaires des trains qui devraient circuler le lendemain sur l’application Ile-de-France Mobilités "
+  "Le trafic est perturbé entre Vincennes et Cergy le Haut, entre Vincennes et Poissy et entre Vincennes et Saint-Germain-en-Laye dans les 2 sens. Pour plus d'informations sur cette perturbation, consultez le fil X du RER A"
  ],
  "prochains": [
   {
@@ -70,12 +91,12 @@
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:09",
-   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
+   "h": "18:08",
+   "dest": "Dourdan"
   },
   {
    "h": "18:09",
-   "dest": "Dourdan"
+   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   }
  ],
  "notifier": true
