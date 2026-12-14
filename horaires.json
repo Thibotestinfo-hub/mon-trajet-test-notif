@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-11T18:00:51+01:00",
- "jour": "2026-12-11",
+ "genere": "2026-12-14T07:59:08+01:00",
+ "jour": "2026-12-14",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -54,7 +54,7 @@
     },
     {
      "h": "06:21",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "06:25",
@@ -94,7 +94,7 @@
     },
     {
      "h": "06:53",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "06:57",
@@ -126,7 +126,7 @@
     },
     {
      "h": "07:21",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "07:23",
@@ -166,7 +166,7 @@
     },
     {
      "h": "07:44",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "07:47",
@@ -206,7 +206,7 @@
     },
     {
      "h": "08:08",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "08:10",
@@ -246,7 +246,7 @@
     },
     {
      "h": "08:31",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "08:33",
@@ -286,7 +286,7 @@
     },
     {
      "h": "08:54",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "08:57",
@@ -294,7 +294,7 @@
     },
     {
      "h": "08:59",
-     "dest": "La Défense"
+     "dest": "Rueil-Malmaison"
     },
     {
      "h": "09:01",
@@ -318,7 +318,7 @@
     },
     {
      "h": "09:13",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "09:15",
@@ -326,7 +326,7 @@
     },
     {
      "h": "09:18",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "09:21",
@@ -370,7 +370,7 @@
     },
     {
      "h": "09:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "09:55",
@@ -390,7 +390,7 @@
     },
     {
      "h": "10:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "10:15",
@@ -410,7 +410,7 @@
     },
     {
      "h": "10:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "10:35",
@@ -430,7 +430,7 @@
     },
     {
      "h": "10:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "10:55",
@@ -450,7 +450,7 @@
     },
     {
      "h": "11:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "11:15",
@@ -470,7 +470,7 @@
     },
     {
      "h": "11:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "11:35",
@@ -490,7 +490,7 @@
     },
     {
      "h": "11:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "11:55",
@@ -510,7 +510,7 @@
     },
     {
      "h": "12:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "12:15",
@@ -530,7 +530,7 @@
     },
     {
      "h": "12:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "12:35",
@@ -550,7 +550,7 @@
     },
     {
      "h": "12:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "12:55",
@@ -570,7 +570,7 @@
     },
     {
      "h": "13:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "13:15",
@@ -590,7 +590,7 @@
     },
     {
      "h": "13:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "13:35",
@@ -610,7 +610,7 @@
     },
     {
      "h": "13:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "13:55",
@@ -630,7 +630,7 @@
     },
     {
      "h": "14:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "14:15",
@@ -650,7 +650,7 @@
     },
     {
      "h": "14:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "14:35",
@@ -670,7 +670,7 @@
     },
     {
      "h": "14:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "14:55",
@@ -690,7 +690,7 @@
     },
     {
      "h": "15:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "15:15",
@@ -710,7 +710,7 @@
     },
     {
      "h": "15:31",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "15:35",
@@ -730,7 +730,7 @@
     },
     {
      "h": "15:51",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "15:55",
@@ -750,7 +750,7 @@
     },
     {
      "h": "16:11",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "16:15",
@@ -770,7 +770,7 @@
     },
     {
      "h": "16:30",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "16:35",
@@ -810,7 +810,7 @@
     },
     {
      "h": "16:58",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "17:00",
@@ -850,7 +850,7 @@
     },
     {
      "h": "17:23",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "17:25",
@@ -890,7 +890,7 @@
     },
     {
      "h": "17:48",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "17:50",
@@ -930,7 +930,7 @@
     },
     {
      "h": "18:13",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "18:15",
@@ -970,7 +970,7 @@
     },
     {
      "h": "18:38",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "18:40",
@@ -1010,7 +1010,7 @@
     },
     {
      "h": "19:03",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "19:05",
@@ -1050,7 +1050,7 @@
     },
     {
      "h": "19:28",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "19:30",
@@ -1134,7 +1134,7 @@
     },
     {
      "h": "20:52",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "20:57",
@@ -1166,7 +1166,7 @@
     },
     {
      "h": "21:37",
-     "dest": "Poissy"
+     "dest": "La Défense"
     },
     {
      "h": "21:45",
@@ -1174,7 +1174,7 @@
     },
     {
      "h": "21:52",
-     "dest": "Sartrouville"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "21:58",
@@ -1182,7 +1182,7 @@
     },
     {
      "h": "22:05",
-     "dest": "Rueil-Malmaison"
+     "dest": "Poissy"
     },
     {
      "h": "22:12",
@@ -1190,7 +1190,7 @@
     },
     {
      "h": "22:20",
-     "dest": "Rueil-Malmaison"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "22:27",
@@ -1198,7 +1198,7 @@
     },
     {
      "h": "22:35",
-     "dest": "Rueil-Malmaison"
+     "dest": "La Défense"
     },
     {
      "h": "22:42",
@@ -1206,7 +1206,7 @@
     },
     {
      "h": "22:50",
-     "dest": "Rueil-Malmaison"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "22:57",
@@ -1214,7 +1214,7 @@
     },
     {
      "h": "23:05",
-     "dest": "La Défense"
+     "dest": "Poissy"
     },
     {
      "h": "23:12",
@@ -1222,7 +1222,7 @@
     },
     {
      "h": "23:20",
-     "dest": "La Défense"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "23:27",
@@ -1230,7 +1230,7 @@
     },
     {
      "h": "23:35",
-     "dest": "La Défense"
+     "dest": "Rueil-Malmaison"
     },
     {
      "h": "23:42",
@@ -1238,7 +1238,7 @@
     },
     {
      "h": "23:50",
-     "dest": "La Défense"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "23:57",
@@ -1246,7 +1246,7 @@
     },
     {
      "h": "00:04",
-     "dest": "La Défense"
+     "dest": "Poissy"
     },
     {
      "h": "00:10",
@@ -1254,7 +1254,7 @@
     },
     {
      "h": "00:16",
-     "dest": "La Défense"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "00:24",
@@ -1262,7 +1262,7 @@
     },
     {
      "h": "00:31",
-     "dest": "La Défense"
+     "dest": "Poissy"
     },
     {
      "h": "00:36",
@@ -1270,7 +1270,7 @@
     },
     {
      "h": "00:46",
-     "dest": "La Défense"
+     "dest": "Cergy le Haut"
     },
     {
      "h": "00:53",
@@ -1293,12 +1293,16 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
-     "h": "05:45",
+     "h": "05:44",
      "dest": "Juvisy"
     },
     {
-     "h": "06:00",
+     "h": "05:59",
      "dest": "Juvisy"
+    },
+    {
+     "h": "06:07",
+     "dest": "Saint-Martin d'Étampes"
     },
     {
      "h": "06:14",
@@ -1373,7 +1377,7 @@
      "dest": "Dourdan la Forêt"
     },
     {
-     "h": "08:29",
+     "h": "08:28",
      "dest": "Juvisy"
     },
     {
@@ -1381,7 +1385,7 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
-     "h": "08:43",
+     "h": "08:42",
      "dest": "Juvisy"
     },
     {
@@ -1501,7 +1505,7 @@
      "dest": "Juvisy"
     },
     {
-     "h": "12:37",
+     "h": "12:38",
      "dest": "Saint-Martin d'Étampes"
     },
     {
@@ -1785,11 +1789,15 @@
      "dest": "Juvisy"
     },
     {
+     "h": "22:37",
+     "dest": "Saint-Martin d'Étampes"
+    },
+    {
      "h": "22:44",
      "dest": "Javel"
     },
     {
-     "h": "23:07",
+     "h": "23:09",
      "dest": "Gare d'Austerlitz"
     }
    ]

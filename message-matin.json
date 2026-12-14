@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-11T07:58:41+01:00",
+ "genere": "2026-12-14T07:59:08+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -11,7 +11,7 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\nÀ Vincennes RER, un trou de 26 mn est annoncé entre deux passages.",
+ "message": "RER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
@@ -23,7 +23,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.1,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -33,11 +33,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.09,
-    "prob": 73,
-    "temp": 10,
-    "vent": 12,
-    "picto": "risque"
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 9,
+    "vent": 9,
+    "picto": "soleil"
    }
   },
   {
@@ -54,11 +54,11 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.15,
-    "prob": 78,
-    "temp": 10,
-    "vent": 11,
-    "picto": "risque"
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 9,
+    "vent": 9,
+    "picto": "soleil"
    }
   },
   {
@@ -75,11 +75,11 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.1,
-    "prob": 83,
-    "temp": 10,
-    "vent": 10,
-    "picto": "risque"
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 9,
+    "vent": 9,
+    "picto": "soleil"
    }
   }
  ],
@@ -88,19 +88,19 @@
  ],
  "prochains": [
   {
-   "h": "07:28",
+   "h": "07:33",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "07:43",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "07:52",
    "dest": "Cergy le Haut"
   },
   {
-   "h": "07:33",
-   "dest": "Poissy"
-  },
-  {
-   "h": "07:59",
-   "dest": "Rueil-Malmaison"
-  },
-  {
-   "h": "08:03",
+   "h": "07:53",
    "dest": "Saint-Germain-en-Laye"
   }
  ],
