@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-14T17:59:45+01:00",
- "jour": "2026-12-14",
+ "genere": "2026-12-15T07:58:07+01:00",
+ "jour": "2026-12-15",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1257,7 +1257,7 @@
      "dest": "Cergy le Haut"
     },
     {
-     "h": "00:23",
+     "h": "00:24",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1265,7 +1265,7 @@
      "dest": "Poissy"
     },
     {
-     "h": "00:35",
+     "h": "00:36",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1333,10 +1333,6 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
-     "h": "07:14",
-     "dest": "Juvisy"
-    },
-    {
      "h": "07:22",
      "dest": "Dourdan la Forêt"
     },
@@ -1401,10 +1397,6 @@
      "dest": "Juvisy"
     },
     {
-     "h": "09:01",
-     "dest": "Bibliothèque François Mitterrand"
-    },
-    {
      "h": "09:07",
      "dest": "Saint-Martin d'Étampes"
     },
@@ -1439,10 +1431,6 @@
     {
      "h": "09:51",
      "dest": "Dourdan la Forêt"
-    },
-    {
-     "h": "09:58",
-     "dest": "Juvisy"
     },
     {
      "h": "10:07",
