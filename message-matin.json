@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-15T07:58:07+01:00",
+ "genere": "2026-12-16T08:00:19+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -34,10 +34,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
-    "vent": 11,
-    "picto": "soleil"
+    "prob": 25,
+    "temp": 8,
+    "vent": 10,
+    "picto": "nuage"
    }
   },
   {
@@ -55,9 +55,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
-    "vent": 11,
+    "prob": 18,
+    "temp": 9,
+    "vent": 10,
     "picto": "soleil"
    }
   },
@@ -76,9 +76,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
-    "vent": 10,
+    "prob": 15,
+    "temp": 8,
+    "vent": 12,
     "picto": "soleil"
    }
   }
@@ -87,10 +87,6 @@
   "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare"
  ],
  "prochains": [
-  {
-   "h": "07:57",
-   "dest": "Poissy"
-  },
   {
    "h": "07:59",
    "dest": "Rueil-Malmaison"
@@ -102,6 +98,10 @@
   {
    "h": "08:04",
    "dest": "Cergy le Haut"
+  },
+  {
+   "h": "08:07",
+   "dest": "Saint-Germain-en-Laye"
   }
  ],
  "notifier": true
