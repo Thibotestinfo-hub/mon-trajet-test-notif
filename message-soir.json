@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-15T18:00:11+01:00",
+ "genere": "2026-12-16T17:59:14+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -11,7 +11,7 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes",
+ "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes\nÀ Issy-Val-de-Seine, un trou de 30 mn est annoncé entre deux passages.",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
@@ -27,8 +27,8 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
+    "prob": 8,
+    "temp": 9,
     "vent": 14,
     "picto": "soleil"
    }
@@ -48,9 +48,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
-    "vent": 13,
+    "prob": 10,
+    "temp": 9,
+    "vent": 14,
     "picto": "soleil"
    }
   },
@@ -69,9 +69,9 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 0,
-    "temp": 11,
-    "vent": 13,
+    "prob": 15,
+    "temp": 8,
+    "vent": 12,
     "picto": "soleil"
    }
   }
@@ -81,20 +81,20 @@
  ],
  "prochains": [
   {
-   "h": "17:48",
+   "h": "17:31",
    "dest": "Juvisy"
   },
   {
-   "h": "17:52",
+   "h": "18:02",
+   "dest": "Juvisy"
+  },
+  {
+   "h": "18:03",
+   "dest": "Versailles Château Rive Gauche"
+  },
+  {
+   "h": "18:08",
    "dest": "Dourdan"
-  },
-  {
-   "h": "17:57",
-   "dest": "Saint-Martin d'Étampes"
-  },
-  {
-   "h": "18:01",
-   "dest": "Juvisy"
   }
  ],
  "notifier": true

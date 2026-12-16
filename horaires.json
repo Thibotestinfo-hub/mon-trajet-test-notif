@@ -1,5 +1,5 @@
 {
- "genere": "2026-12-16T08:00:19+01:00",
+ "genere": "2026-12-16T17:59:14+01:00",
  "jour": "2026-12-16",
  "arrets": {
   "matin": {
@@ -1613,10 +1613,6 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
-     "h": "16:46",
-     "dest": "Juvisy"
-    },
-    {
      "h": "16:52",
      "dest": "Dourdan"
     },
@@ -1647,10 +1643,6 @@
     {
      "h": "17:27",
      "dest": "Saint-Martin d'Étampes"
-    },
-    {
-     "h": "17:31",
-     "dest": "Juvisy"
     },
     {
      "h": "17:37",
@@ -1737,10 +1729,6 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
-     "h": "19:43",
-     "dest": "Juvisy"
-    },
-    {
      "h": "19:58",
      "dest": "Juvisy"
     },
@@ -1791,10 +1779,6 @@
     {
      "h": "22:37",
      "dest": "Saint-Martin d'Étampes"
-    },
-    {
-     "h": "22:44",
-     "dest": "Javel"
     },
     {
      "h": "23:09",
