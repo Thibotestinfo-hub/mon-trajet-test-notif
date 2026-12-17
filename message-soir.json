@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-16T17:59:14+01:00",
+ "genere": "2026-12-17T18:01:34+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -11,12 +11,12 @@
  "lignes": [
   "RER C"
  ],
- "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes\nÀ Issy-Val-de-Seine, un trou de 30 mn est annoncé entre deux passages.",
+ "message": "RER C perturbé sur votre tronçon.\n→ 15 mn à pied jusqu'à Mairie d'Issy, M12 jusqu'à Saint-Lazare, puis RER A jusqu'à Vincennes",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
  "departs": null,
- "pluie_mm": 0.0,
+ "pluie_mm": 0.2,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -26,10 +26,10 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 8,
-    "temp": 9,
-    "vent": 14,
+    "mm": 0.12,
+    "prob": null,
+    "temp": 10,
+    "vent": 12,
     "picto": "soleil"
    }
   },
@@ -47,9 +47,9 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 10,
-    "temp": 9,
+    "mm": 0.18,
+    "prob": null,
+    "temp": 11,
     "vent": 14,
     "picto": "soleil"
    }
@@ -68,10 +68,10 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 15,
-    "temp": 8,
-    "vent": 12,
+    "mm": 0.12,
+    "prob": null,
+    "temp": 10,
+    "vent": 13,
     "picto": "soleil"
    }
   }
@@ -85,15 +85,15 @@
    "dest": "Juvisy"
   },
   {
-   "h": "18:02",
-   "dest": "Juvisy"
+   "h": "17:37",
+   "dest": "Dourdan"
   },
   {
-   "h": "18:03",
-   "dest": "Versailles Château Rive Gauche"
+   "h": "17:49",
+   "dest": "Chaville - Vélizy"
   },
   {
-   "h": "18:08",
+   "h": "17:52",
    "dest": "Dourdan"
   }
  ],
