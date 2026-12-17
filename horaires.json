@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-16T17:59:14+01:00",
- "jour": "2026-12-16",
+ "genere": "2026-12-17T07:58:24+01:00",
+ "jour": "2026-12-17",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -21,28 +21,12 @@
      "dest": "Saint-Germain-en-Laye"
     },
     {
-     "h": "05:44",
-     "dest": "Poissy"
-    },
-    {
-     "h": "05:51",
-     "dest": "Saint-Germain-en-Laye"
-    },
-    {
      "h": "05:55",
      "dest": "Cergy le Haut"
     },
     {
-     "h": "06:01",
-     "dest": "Saint-Germain-en-Laye"
-    },
-    {
      "h": "06:06",
      "dest": "Poissy"
-    },
-    {
-     "h": "06:10",
-     "dest": "Saint-Germain-en-Laye"
     },
     {
      "h": "06:13",
@@ -1613,6 +1597,10 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
+     "h": "16:46",
+     "dest": "Juvisy"
+    },
+    {
      "h": "16:52",
      "dest": "Dourdan"
     },
@@ -1643,6 +1631,10 @@
     {
      "h": "17:27",
      "dest": "Saint-Martin d'Étampes"
+    },
+    {
+     "h": "17:31",
+     "dest": "Juvisy"
     },
     {
      "h": "17:37",
@@ -1729,6 +1721,10 @@
      "dest": "Saint-Martin d'Étampes"
     },
     {
+     "h": "19:43",
+     "dest": "Juvisy"
+    },
+    {
      "h": "19:58",
      "dest": "Juvisy"
     },
@@ -1779,6 +1775,10 @@
     {
      "h": "22:37",
      "dest": "Saint-Martin d'Étampes"
+    },
+    {
+     "h": "22:44",
+     "dest": "Javel"
     },
     {
      "h": "23:09",
