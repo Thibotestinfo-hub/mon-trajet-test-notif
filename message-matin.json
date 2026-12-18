@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-17T07:58:24+01:00",
+ "genere": "2026-12-18T07:58:10+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -24,7 +24,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.1,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -34,11 +34,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.09,
-    "prob": 5,
-    "temp": 11,
-    "vent": 15,
-    "picto": "soleil"
+    "mm": 0.0,
+    "prob": 53,
+    "temp": 10,
+    "vent": 17,
+    "picto": "risque"
    }
   },
   {
@@ -55,11 +55,11 @@
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.09,
-    "prob": 15,
-    "temp": 11,
-    "vent": 14,
-    "picto": "soleil"
+    "mm": 0.0,
+    "prob": 58,
+    "temp": 10,
+    "vent": 18,
+    "picto": "risque"
    }
   },
   {
@@ -76,34 +76,34 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.03,
-    "prob": 23,
-    "temp": 11,
-    "vent": 11,
-    "picto": "soleil"
+    "mm": 0.0,
+    "prob": 55,
+    "temp": 10,
+    "vent": 18,
+    "picto": "risque"
    }
   }
  ],
  "detail": [
-  "Le trafic est très perturbé sur l'ensemble de la ligne. Pour plus d'informations sur cette perturbation, consultez le fil X du RER A . Motif : malaise voyageur sur le quai (en gare de Nation). Incident terminé.",
-  "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare"
+  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Pour préparer votre trajet et avant de",
+  "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a"
  ],
  "prochains": [
   {
-   "h": "07:30",
-   "dest": "Nanterre Préfecture"
+   "h": "07:58",
+   "dest": "Poissy"
   },
   {
-   "h": "07:35",
-   "dest": "Rueil-Malmaison"
-  },
-  {
-   "h": "07:44",
+   "h": "07:58",
    "dest": "Chatou - Croissy"
   },
   {
-   "h": "07:45",
-   "dest": "Cergy le Haut"
+   "h": "07:59",
+   "dest": "Rueil-Malmaison"
+  },
+  {
+   "h": "08:02",
+   "dest": "Saint-Germain-en-Laye"
   }
  ],
  "notifier": true

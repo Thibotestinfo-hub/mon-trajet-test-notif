@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-17T18:01:34+01:00",
- "jour": "2026-12-17",
+ "genere": "2026-12-18T07:58:10+01:00",
+ "jour": "2026-12-18",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -21,12 +21,28 @@
      "dest": "Saint-Germain-en-Laye"
     },
     {
+     "h": "05:44",
+     "dest": "Poissy"
+    },
+    {
+     "h": "05:51",
+     "dest": "Saint-Germain-en-Laye"
+    },
+    {
      "h": "05:55",
      "dest": "Cergy le Haut"
     },
     {
+     "h": "06:01",
+     "dest": "Saint-Germain-en-Laye"
+    },
+    {
      "h": "06:06",
      "dest": "Poissy"
+    },
+    {
+     "h": "06:10",
+     "dest": "Saint-Germain-en-Laye"
     },
     {
      "h": "06:13",
@@ -375,10 +391,6 @@
     {
      "h": "10:11",
      "dest": "La Défense"
-    },
-    {
-     "h": "10:12",
-     "dest": "Saint-Germain-en-Laye"
     },
     {
      "h": "10:15",
@@ -1245,7 +1257,7 @@
      "dest": "Cergy le Haut"
     },
     {
-     "h": "00:23",
+     "h": "00:24",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1253,7 +1265,7 @@
      "dest": "Poissy"
     },
     {
-     "h": "00:35",
+     "h": "00:36",
      "dest": "Saint-Germain-en-Laye"
     },
     {
