@@ -1,102 +1,110 @@
 {
- "moment": "soir",
- "libelle": "Bureau → Domicile",
- "genere": "2026-12-18T17:58:58+01:00",
+ "moment": "matin",
+ "libelle": "Domicile → Bureau",
+ "genere": "2026-12-21T07:58:08+01:00",
  "plage": [
-  "18h15",
-  "19h45"
+  "08h15",
+  "08h40"
  ],
  "statut": "perturbe",
- "titre": "RER C et RER A perturbé",
+ "titre": "RER A et RER C perturbé",
  "lignes": [
-  "RER C",
-  "RER A"
+  "RER A",
+  "RER C"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nPluie annoncée sur la passerelle : 0,8 mm.",
+ "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\nRER B : incident ailleurs sur la ligne. Votre gare n'est pas citée, mais votre train peut être retardé.",
  "arbitrage": null,
- "a_confirmer": true,
- "retard_mn": 8,
- "departs": null,
- "pluie_mm": 0.8,
+ "a_confirmer": false,
+ "retard_mn": 10,
+ "departs": {
+  "confort": null,
+  "tard": "08h28",
+  "cible_confort": "09h15",
+  "cible_tard": "09h30",
+  "confort_perdu": true,
+  "intenable": false
+ },
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
-   "nom": "Marche jusqu'à Issy-Val-de-Seine",
+   "nom": "Marche jusqu'à Vincennes RER",
    "ligne": null,
    "etat": "ok",
-   "duree": 6,
+   "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.35,
-    "prob": 13,
-    "temp": 10,
-    "vent": 14,
-    "picto": "pluie"
+    "mm": 0.0,
+    "prob": 20,
+    "temp": 9,
+    "vent": 12,
+    "picto": "soleil"
    }
   },
   {
-   "nom": "Issy-Val-de-Seine → Austerlitz",
+   "nom": "Vincennes → Gare de Lyon",
+   "ligne": "RER A",
+   "etat": "ko",
+   "duree": 10,
+   "couleur": "#E2231A"
+  },
+  {
+   "nom": "Passerelle Charles-de-Gaulle",
+   "ligne": null,
+   "etat": "ok",
+   "duree": 10,
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 10,
+    "temp": 9,
+    "vent": 12,
+    "picto": "soleil"
+   }
+  },
+  {
+   "nom": "Austerlitz → Issy-Val-de-Seine",
    "ligne": "RER C",
    "etat": "ko",
    "duree": 19,
    "couleur": "#FFCE00"
   },
   {
-   "nom": "Passerelle Charles-de-Gaulle",
-   "ligne": null,
-   "etat": "pluie",
-   "duree": 10,
-   "couleur": "#8a8f98",
-   "meteo": {
-    "mm": 0.76,
-    "prob": 28,
-    "temp": 10,
-    "vent": 15,
-    "picto": "pluie"
-   }
-  },
-  {
-   "nom": "Gare de Lyon → Vincennes",
-   "ligne": "RER A",
-   "etat": "ko",
-   "duree": 11,
-   "couleur": "#E2231A"
-  },
-  {
-   "nom": "Marche jusqu'au domicile",
+   "nom": "Marche jusqu'au bureau",
    "ligne": null,
    "etat": "ok",
-   "duree": 5,
+   "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.92,
-    "prob": 20,
-    "temp": 10,
-    "vent": 15,
-    "picto": "pluie"
+    "mm": 0.0,
+    "prob": 10,
+    "temp": 8,
+    "vent": 10,
+    "picto": "soleil"
    }
   }
  ],
  "detail": [
-  "Métro 4 : Fermeture de la station Saint-Michel jusqu'au samedi 19 décembre Motif : Travaux de modernisation de la gare",
-  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Pour préparer votre trajet et avant de"
+  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Pour préparer votre trajet et avant de",
+  "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a",
+  "Le trafic est interrompu entre Antony et Orsay-Ville dans les 2 sens jusqu'à nouvel avis et fortement perturbé sur le reste de la ligne. Dans la mesure du possible, nous vous invitons à reporter votre voyage. Pour plus d"
  ],
  "prochains": [
   {
-   "h": "18:01",
-   "dest": "Juvisy"
+   "h": "07:45",
+   "dest": "La Défense"
   },
   {
-   "h": "18:02",
-   "dest": "Versailles Château Rive Gauche"
+   "h": "07:47",
+   "dest": "Le Vésinet - Le Pecq"
   },
   {
-   "h": "18:09",
-   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
+   "h": "07:58",
+   "dest": "Poissy"
   },
   {
-   "h": "18:09",
-   "dest": "Dourdan"
+   "h": "08:02",
+   "dest": "Rueil-Malmaison"
   }
  ],
  "notifier": true

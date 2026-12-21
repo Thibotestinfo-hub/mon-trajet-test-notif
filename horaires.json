@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-18T17:58:58+01:00",
- "jour": "2026-12-18",
+ "genere": "2026-12-21T07:58:08+01:00",
+ "jour": "2026-12-21",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -1257,7 +1257,7 @@
      "dest": "Cergy le Haut"
     },
     {
-     "h": "00:23",
+     "h": "00:24",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1265,7 +1265,7 @@
      "dest": "Poissy"
     },
     {
-     "h": "00:35",
+     "h": "00:36",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1797,7 +1797,7 @@
      "dest": "Javel"
     },
     {
-     "h": "23:09",
+     "h": "23:08",
      "dest": "Gare d'Austerlitz"
     }
    ]
