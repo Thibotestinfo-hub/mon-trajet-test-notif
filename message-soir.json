@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-21T18:01:05+01:00",
+ "genere": "2026-12-22T18:00:48+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -66,7 +66,7 @@
    "dest": "Juvisy"
   },
   {
-   "h": "18:02",
+   "h": "18:05",
    "dest": "Versailles Château Rive Gauche"
   },
   {
@@ -74,7 +74,7 @@
    "dest": "Dourdan"
   },
   {
-   "h": "18:09",
+   "h": "18:11",
    "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   }
  ],
