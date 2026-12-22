@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-21T07:58:08+01:00",
+ "genere": "2026-12-22T07:58:05+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -12,7 +12,7 @@
   "RER A",
   "RER C"
  ],
- "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\nRER B : incident ailleurs sur la ligne. Votre gare n'est pas citée, mais votre train peut être retardé.",
+ "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
@@ -35,10 +35,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 20,
-    "temp": 9,
-    "vent": 12,
-    "picto": "soleil"
+    "prob": 50,
+    "temp": 8,
+    "vent": 18,
+    "picto": "risque"
    }
   },
   {
@@ -56,10 +56,10 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 10,
+    "prob": 40,
     "temp": 9,
-    "vent": 12,
-    "picto": "soleil"
+    "vent": 19,
+    "picto": "nuage"
    }
   },
   {
@@ -77,34 +77,33 @@
    "couleur": "#8a8f98",
    "meteo": {
     "mm": 0.0,
-    "prob": 10,
+    "prob": 38,
     "temp": 8,
-    "vent": 10,
-    "picto": "soleil"
+    "vent": 19,
+    "picto": "nuage"
    }
   }
  ],
  "detail": [
   "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Pour préparer votre trajet et avant de",
-  "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a",
-  "Le trafic est interrompu entre Antony et Orsay-Ville dans les 2 sens jusqu'à nouvel avis et fortement perturbé sur le reste de la ligne. Dans la mesure du possible, nous vous invitons à reporter votre voyage. Pour plus d"
+  "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a"
  ],
  "prochains": [
-  {
-   "h": "07:45",
-   "dest": "La Défense"
-  },
-  {
-   "h": "07:47",
-   "dest": "Le Vésinet - Le Pecq"
-  },
   {
    "h": "07:58",
    "dest": "Poissy"
   },
   {
-   "h": "08:02",
+   "h": "08:00",
    "dest": "Rueil-Malmaison"
+  },
+  {
+   "h": "08:03",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "08:05",
+   "dest": "Cergy le Haut"
   }
  ],
  "notifier": true
