@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-22T18:00:48+01:00",
+ "genere": "2026-12-23T18:00:29+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -58,7 +58,7 @@
  ],
  "detail": [
   "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a",
-  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Pour préparer votre trajet et avant de"
+  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à prév"
  ],
  "prochains": [
   {
@@ -66,16 +66,16 @@
    "dest": "Juvisy"
   },
   {
-   "h": "18:05",
+   "h": "18:03",
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:07",
-   "dest": "Dourdan"
+   "h": "18:09",
+   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   },
   {
-   "h": "18:11",
-   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
+   "h": "18:10",
+   "dest": "Dourdan"
   }
  ],
  "notifier": true
