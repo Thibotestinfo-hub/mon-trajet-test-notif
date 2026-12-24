@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-23T18:00:29+01:00",
+ "genere": "2026-12-24T18:00:33+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -12,7 +12,7 @@
   "RER C",
   "RER A"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied",
+ "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nÀ Issy-Val-de-Seine, un trou de 24 mn est annoncé entre deux passages.",
  "arbitrage": null,
  "a_confirmer": true,
  "retard_mn": 8,
@@ -58,9 +58,13 @@
  ],
  "detail": [
   "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a",
-  "RER A: Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à prév"
+  "RER A : Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à pré"
  ],
  "prochains": [
+  {
+   "h": "17:37",
+   "dest": "Dourdan"
+  },
   {
    "h": "18:01",
    "dest": "Juvisy"
@@ -70,11 +74,7 @@
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:09",
-   "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
-  },
-  {
-   "h": "18:10",
+   "h": "18:07",
    "dest": "Dourdan"
   }
  ],
