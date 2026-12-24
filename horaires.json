@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-23T18:00:29+01:00",
- "jour": "2026-12-23",
+ "genere": "2026-12-24T07:59:30+01:00",
+ "jour": "2026-12-24",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -30,7 +30,7 @@
     },
     {
      "h": "05:55",
-     "dest": "Cergy le Haut"
+     "dest": "La Défense"
     },
     {
      "h": "06:01",
@@ -54,10 +54,6 @@
     },
     {
      "h": "06:21",
-     "dest": "La Défense"
-    },
-    {
-     "h": "06:22",
      "dest": "La Défense"
     },
     {
