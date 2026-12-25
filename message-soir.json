@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-24T18:00:33+01:00",
+ "genere": "2026-12-25T18:01:01+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -12,7 +12,7 @@
   "RER C",
   "RER A"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nÀ Issy-Val-de-Seine, un trou de 24 mn est annoncé entre deux passages.",
+ "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied",
  "arbitrage": null,
  "a_confirmer": true,
  "retard_mn": 8,
@@ -62,20 +62,20 @@
  ],
  "prochains": [
   {
-   "h": "17:37",
-   "dest": "Dourdan"
-  },
-  {
-   "h": "18:01",
-   "dest": "Juvisy"
-  },
-  {
-   "h": "18:03",
+   "h": "18:02",
    "dest": "Versailles Château Rive Gauche"
   },
   {
-   "h": "18:07",
-   "dest": "Dourdan"
+   "h": "18:08",
+   "dest": "Invalides"
+  },
+  {
+   "h": "18:14",
+   "dest": "Juvisy"
+  },
+  {
+   "h": "18:17",
+   "dest": "Versailles Château Rive Gauche"
   }
  ],
  "notifier": true
