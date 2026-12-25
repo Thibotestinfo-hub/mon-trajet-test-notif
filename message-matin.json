@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-24T07:59:30+01:00",
+ "genere": "2026-12-25T07:58:35+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -24,7 +24,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": null,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -32,7 +32,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 11,
+    "picto": "soleil"
+   }
   },
   {
    "nom": "Vincennes → Gare de Lyon",
@@ -46,7 +53,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 10,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 10,
+    "picto": "soleil"
+   }
   },
   {
    "nom": "Austerlitz → Issy-Val-de-Seine",
@@ -60,7 +74,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.0,
+    "prob": 0,
+    "temp": 11,
+    "vent": 12,
+    "picto": "soleil"
+   }
   }
  ],
  "detail": [
@@ -69,19 +90,19 @@
  ],
  "prochains": [
   {
-   "h": "07:45",
-   "dest": "La Défense"
-  },
-  {
-   "h": "08:02",
-   "dest": "Saint-Germain-en-Laye"
-  },
-  {
-   "h": "08:05",
+   "h": "07:59",
    "dest": "Cergy le Haut"
   },
   {
-   "h": "08:06",
+   "h": "08:07",
+   "dest": "Saint-Germain-en-Laye"
+  },
+  {
+   "h": "08:15",
+   "dest": "Poissy"
+  },
+  {
+   "h": "08:22",
    "dest": "Saint-Germain-en-Laye"
   }
  ],
