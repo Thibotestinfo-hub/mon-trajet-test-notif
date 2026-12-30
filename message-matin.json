@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-29T07:58:13+01:00",
+ "genere": "2026-12-30T07:58:19+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -12,7 +12,7 @@
   "RER A",
   "RER C"
  ],
- "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
+ "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\n\nPluie annoncée sur la passerelle : 0,3 mm, 53 % de risque.\n→ le détour par le B n'est pas praticable aujourd'hui. Prenez un parapluie.",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
@@ -24,7 +24,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.0,
+ "pluie_mm": 0.3,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -34,11 +34,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 58,
-    "temp": 9,
-    "vent": 11,
-    "picto": "risque"
+    "mm": 0.39,
+    "prob": 10,
+    "temp": 10,
+    "vent": 18,
+    "picto": "pluie"
    }
   },
   {
@@ -51,15 +51,15 @@
   {
    "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
-   "etat": "ok",
+   "etat": "pluie",
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 58,
-    "temp": 9,
-    "vent": 12,
-    "picto": "risque"
+    "mm": 0.3,
+    "prob": 53,
+    "temp": 10,
+    "vent": 18,
+    "picto": "pluie"
    }
   },
   {
@@ -76,11 +76,11 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.0,
-    "prob": 55,
-    "temp": 9,
-    "vent": 13,
-    "picto": "risque"
+    "mm": 0.33,
+    "prob": 58,
+    "temp": 11,
+    "vent": 22,
+    "picto": "pluie"
    }
   }
  ],
@@ -90,19 +90,19 @@
  ],
  "prochains": [
   {
-   "h": "08:00",
+   "h": "07:58",
    "dest": "La Défense"
   },
   {
-   "h": "08:02",
+   "h": "08:01",
    "dest": "Cergy le Haut"
   },
   {
-   "h": "08:04",
+   "h": "08:05",
    "dest": "Saint-Germain-en-Laye"
   },
   {
-   "h": "08:08",
+   "h": "08:09",
    "dest": "Poissy"
   }
  ],
