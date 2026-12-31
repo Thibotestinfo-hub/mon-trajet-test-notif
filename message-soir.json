@@ -1,7 +1,7 @@
 {
  "moment": "soir",
  "libelle": "Bureau → Domicile",
- "genere": "2026-12-30T18:00:34+01:00",
+ "genere": "2026-12-31T18:02:23+01:00",
  "plage": [
   "18h15",
   "19h45"
@@ -12,12 +12,12 @@
   "RER C",
   "RER A"
  ],
- "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied",
+ "message": "RER C perturbé, et les alternatives le sont aussi.\nRER A perturbé sur votre tronçon.\n→ M1 depuis Gare de Lyon jusqu'à Bérault, puis 8 mn à pied\nPluie annoncée sur la passerelle : 0,5 mm.",
  "arbitrage": null,
  "a_confirmer": true,
  "retard_mn": 8,
  "departs": null,
- "pluie_mm": null,
+ "pluie_mm": 0.5,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -25,7 +25,14 @@
    "ligne": null,
    "etat": "ok",
    "duree": 6,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.66,
+    "prob": null,
+    "temp": 6,
+    "vent": 15,
+    "picto": "pluie"
+   }
   },
   {
    "nom": "Issy-Val-de-Seine → Austerlitz",
@@ -37,9 +44,16 @@
   {
    "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
-   "etat": "ok",
+   "etat": "pluie",
    "duree": 10,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.45,
+    "prob": null,
+    "temp": 6,
+    "vent": 16,
+    "picto": "pluie"
+   }
   },
   {
    "nom": "Gare de Lyon → Vincennes",
@@ -53,12 +67,19 @@
    "ligne": null,
    "etat": "ok",
    "duree": 5,
-   "couleur": "#8a8f98"
+   "couleur": "#8a8f98",
+   "meteo": {
+    "mm": 0.26,
+    "prob": null,
+    "temp": 6,
+    "vent": 16,
+    "picto": "pluie"
+   }
   }
  ],
  "detail": [
   "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a",
-  "RER A : Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à pré"
+  "Vendredi 1er janvier En prévision du passage de la tempête Eric et face aux risques de vents violents, SNCF Réseau, gestionnaire du réseau ferré national, a décidé de limiter la vitesse des trains sur les lignes emprunté"
  ],
  "prochains": [
   {
@@ -66,11 +87,11 @@
    "dest": "Juvisy"
   },
   {
-   "h": "18:07",
+   "h": "18:08",
    "dest": "Dourdan"
   },
   {
-   "h": "18:11",
+   "h": "18:10",
    "dest": "Saint-Quentin en Yvelines - Montigny-le-Bretonneux"
   },
   {
