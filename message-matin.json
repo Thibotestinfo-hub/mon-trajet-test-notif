@@ -1,7 +1,7 @@
 {
  "moment": "matin",
  "libelle": "Domicile → Bureau",
- "genere": "2026-12-30T07:58:19+01:00",
+ "genere": "2026-12-31T08:00:06+01:00",
  "plage": [
   "08h15",
   "08h40"
@@ -12,7 +12,7 @@
   "RER A",
   "RER C"
  ],
- "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine\n\nPluie annoncée sur la passerelle : 0,3 mm, 53 % de risque.\n→ le détour par le B n'est pas praticable aujourd'hui. Prenez un parapluie.",
+ "message": "RER A perturbé sur votre tronçon.\n→ M1 à Bérault (8 mn à pied) jusqu'à Gare de Lyon\nRER C perturbé sur votre tronçon.\n→ T2 jusqu'à Issy-Val-de-Seine",
  "arbitrage": null,
  "a_confirmer": false,
  "retard_mn": 10,
@@ -24,7 +24,7 @@
   "confort_perdu": true,
   "intenable": false
  },
- "pluie_mm": 0.3,
+ "pluie_mm": 0.0,
  "meteo_source": "Météo-France AROME 1,5 km, pas de 15 mn",
  "segments": [
   {
@@ -34,11 +34,11 @@
    "duree": 5,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.39,
-    "prob": 10,
-    "temp": 10,
-    "vent": 18,
-    "picto": "pluie"
+    "mm": 0.0,
+    "prob": 68,
+    "temp": 6,
+    "vent": 17,
+    "picto": "risque"
    }
   },
   {
@@ -51,15 +51,15 @@
   {
    "nom": "Passerelle Charles-de-Gaulle",
    "ligne": null,
-   "etat": "pluie",
+   "etat": "ok",
    "duree": 10,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.3,
-    "prob": 53,
-    "temp": 10,
-    "vent": 18,
-    "picto": "pluie"
+    "mm": 0.0,
+    "prob": 90,
+    "temp": 6,
+    "vent": 16,
+    "picto": "risque"
    }
   },
   {
@@ -76,25 +76,21 @@
    "duree": 6,
    "couleur": "#8a8f98",
    "meteo": {
-    "mm": 0.33,
-    "prob": 58,
-    "temp": 11,
-    "vent": 22,
-    "picto": "pluie"
+    "mm": 0.0,
+    "prob": 93,
+    "temp": 6,
+    "vent": 17,
+    "picto": "risque"
    }
   }
  ],
  "detail": [
-  "RER A : Adaptation de l’offre de transport Pendant les vacances scolaires du 25/12/26 au 01/01/27, l’offre de transport est adaptée sur votre RER A. Certains trains ne circulent pas. Des suppressions sont également à pré",
+  "Vendredi 1er janvier Le passage de la tempête Eric entraînera des interruptions de trafic et des limitations de vitesse sur de nombreux trains et RER circulant en Île-de-France le vendredi 1er janvier. Dans la mesure du ",
   "RER C : adaptation de l’offre de transport. Pendant les vacances scolaires du 25 décembre au 01 janvier, l’offre de transport est adaptée sur votre RER C. Certains trains ne circulent pas. Pour préparer votre trajet et a"
  ],
  "prochains": [
   {
-   "h": "07:58",
-   "dest": "La Défense"
-  },
-  {
-   "h": "08:01",
+   "h": "08:02",
    "dest": "Cergy le Haut"
   },
   {
@@ -104,6 +100,10 @@
   {
    "h": "08:09",
    "dest": "Poissy"
+  },
+  {
+   "h": "08:13",
+   "dest": "Saint-Germain-en-Laye"
   }
  ],
  "notifier": true

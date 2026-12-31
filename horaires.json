@@ -1,6 +1,6 @@
 {
- "genere": "2026-12-30T18:00:34+01:00",
- "jour": "2026-12-30",
+ "genere": "2026-12-31T08:00:06+01:00",
+ "jour": "2026-12-31",
  "arrets": {
   "matin": {
    "libelle": "Vincennes RER",
@@ -821,7 +821,7 @@
      "dest": "Cergy le Haut"
     },
     {
-     "h": "00:24",
+     "h": "00:25",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -829,7 +829,7 @@
      "dest": "Poissy"
     },
     {
-     "h": "00:35",
+     "h": "00:36",
      "dest": "Saint-Germain-en-Laye"
     },
     {
@@ -1197,8 +1197,16 @@
      "dest": "Juvisy"
     },
     {
-     "h": "23:08",
-     "dest": "Gare d'Austerlitz"
+     "h": "23:07",
+     "dest": "Saint-Martin d'Étampes"
+    },
+    {
+     "h": "23:14",
+     "dest": "Juvisy"
+    },
+    {
+     "h": "00:14",
+     "dest": "Juvisy"
     }
    ]
   }
